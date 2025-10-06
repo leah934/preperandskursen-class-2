@@ -1,0 +1,21 @@
+h1 {
+    color: red;
+    font-style: italic;
+
+}
+
+h2 {
+    background-color: rgb(149, 149, 215);
+    font-size: medium;
+    margin: 20px;
+    padding: 10px;
+
+    border-color: magenta;
+    border-width: 5px;
+    border-style: dotted;
+
+}
+
+body {
+    background-color: antiquewhite;
+}
